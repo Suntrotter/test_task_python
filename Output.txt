@@ -1,0 +1,3 @@
+Square  Perimeter 4.000 Area 1.000
+Rectangle  Perimeter 4.000 Area 1.000
+Circle  Perimeter 12.566 Area 12.566
